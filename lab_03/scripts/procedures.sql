@@ -18,6 +18,7 @@ BEGIN
     IF NOT FOUND THEN 
         RAISE EXCEPTION 'The cell with ID % doesn`t exist!', target_cell_id;
     END IF;
+    
 
     SELECT COUNT(*) INTO current_count 
     FROM prisoners
